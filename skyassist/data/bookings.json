@@ -1,0 +1,13 @@
+{
+  "_note": "ALL DATA IS FAKE. Nimbus Air is a fictional airline used for teaching.",
+  "customers": {
+    "C1": {"name": "Priya", "email": "priya@example.com", "tier": "gold"},
+    "C2": {"name": "Marcus", "email": "marcus@example.com", "tier": "silver"}
+  },
+  "bookings": {
+    "NB123456": {"customer_id": "C1", "route": "SIN-LHR", "date": "2027-01-20", "fare_sgd": 2850, "status": "confirmed"},
+    "NB234567": {"customer_id": "C1", "route": "SIN-BKK", "date": "2027-02-03", "fare_sgd": 320,  "status": "confirmed"},
+    "NB345678": {"customer_id": "C2", "route": "SIN-SYD", "date": "2027-01-11", "fare_sgd": 1180, "status": "confirmed"},
+    "NB482913": {"customer_id": "C2", "route": "SIN-HND", "date": "2027-03-15", "fare_sgd": 960,  "status": "confirmed"}
+  }
+}

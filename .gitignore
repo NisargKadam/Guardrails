@@ -1,0 +1,12 @@
+# Secrets: never commit real keys. Only .env.example is tracked.
+.env
+.venv/
+__pycache__/
+.pytest_cache/
+*.pyc
+
+# Files the app writes while it runs (fake payments / fake emails / graph export)
+skyassist/data/refunds_log.jsonl
+skyassist/data/outbox.jsonl
+graph.mmd
+.DS_Store
